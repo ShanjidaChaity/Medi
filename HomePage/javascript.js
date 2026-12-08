@@ -3,15 +3,27 @@ var menuToggle = document.getElementById("menuToggle");
 var menu = document.getElementById("menu");
 
 if (menuToggle && menu) {
+  function setMenuOpen(isOpen) {
+    menu.classList.toggle("open", isOpen);
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+    var menuIcon = menuToggle.querySelector("i");
+
+    if (menuIcon) {
+      menuIcon.classList.toggle("ti-menu-2", !isOpen);
+      menuIcon.classList.toggle("ti-x", isOpen);
+    }
+  }
+
   menuToggle.addEventListener("click", function () {
-    menu.classList.toggle("open");
+    setMenuOpen(!menu.classList.contains("open"));
   });
 
   var menuLinks = menu.querySelectorAll("a");
 
   for (var i = 0; i < menuLinks.length; i++) {
     menuLinks[i].addEventListener("click", function () {
-      menu.classList.remove("open");
+      setMenuOpen(false);
     });
   }
 }
