@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediBook - Book Your Doctor Appointment Easily</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- navigation-->
+  <header class="navbar">
+    <a href="homepage.html" class="brand"><i class="ti ti-heartbeat"></i> MediBook</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><i class="ti ti-menu-2"></i></button>
+
+    <nav class="menu" id="menu">
+      <a href="homepage.html" class="active">Home</a>
+      <a href="doctors.php">Doctors</a>
+      <a href="#how">How it works</a>
+      <a href="#contact">Contact</a>
+      <a href="login.html" class="btn btn-outline">Login</a>
+      <a href="login.html" class="btn btn-fill">Register</a>
+    </nav>
+  </header>
+
+  <!-- hero section -->
+  <section class="hero">
+    <div class="hero-text">
+      <span class="badge">Better Care · Healthier Life</span>
+      <h1>Book your doctor appointment <span>easily</span></h1>
+      <p>Find the right doctor, check available slots and book online, anytime and anywhere.</p>
+      <a href="doctors.php" class="btn btn-fill big">Find a Doctor <i class="ti ti-arrow-right"></i></a>
+    </div>
+
+    <div class="img-slot hero-img">
+      <img src="image/hero.png" alt="Doctor appointment">
+    </div>
+  </section>
+
+  <!-- search bar -->
+  <form class="search" id="searchForm" action="doctors.php" method="GET">
+    <div class="field">
+      <i class="ti ti-search"></i>
+      <input type="text" name="q" id="searchName" placeholder="Doctor name">
+    </div>
+    <div class="field">
+      <i class="ti ti-layout-grid"></i>
+      <select name="specialty" id="searchSpecialty">
+        <option value="">Specialty</option>
+        <option>Cardiology</option>
+        <option>Dermatology</option>
+        <option>Pediatrics</option>
+        <option>Orthopedics</option>
+        <option>General Medicine</option>
+      </select>
+    </div>
+    <div class="field">
+      <i class="ti ti-calendar"></i>
+      <input type="date" name="date" id="searchDate">
+    </div>
+    <button type="submit" class="btn btn-fill">Search</button>
+  </form>
+
+  <!--  How it works -->
+  <section class="section" id="how">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step">
+        <i class="ti ti-search"></i>
+        <h3>Find a doctor</h3>
+        <p>Search by name, specialty or date.</p>
+      </div>
+      <div class="step">
+        <i class="ti ti-calendar-time"></i>
+        <h3>Pick a slot</h3>
+        <p>Choose a free date and time.</p>
+      </div>
+      <div class="step">
+        <i class="ti ti-circle-check"></i>
+        <h3>Get confirmed</h3>
+        <p>The doctor approves and you are notified.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Doctors -->
+  <section class="section">
+    <div class="title-row">
+      <h2>Featured doctors</h2>
+      <a href="doctors.php">View all <i class="ti ti-arrow-right"></i></a>
+    </div>
+
+    <div class="doctors">
+      <div class="doctor">
+        <div class="img-slot doctor-img">
+          <img src="image/dr-rahman.png" alt="Dr. Ahmed Rahman">
+        </div>
+        <h3>Dr. Ahmed Rahman</h3>
+        <p>Cardiologist</p>
+        <a href="doctors.php" class="btn btn-outline full">View profile</a>
+      </div>
+
+      <div class="doctor">
+        <div class="img-slot doctor-img">
+          <img src="image/dr-fatema.png" alt="Dr. Fatema Akter">
+        </div>
+        <h3>Dr. Fatema Akter</h3>
+        <p>Dermatologist</p>
+        <a href="doctors.php" class="btn btn-outline full">View profile</a>
+      </div>
+
+      <div class="doctor">
+        <div class="img-slot doctor-img">
+          <img src="image/dr-rahman.png" alt="Dr. Hasan Mahmud">
+        </div>
+        <h3>Dr. Hasan Mahmud</h3>
+        <p>General Physician</p>
+        <a href="doctors.php" class="btn btn-outline full">View profile</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="footer" id="contact">
+    <div class="footer-brand"><i class="ti ti-heartbeat"></i> MediBook</div>
+    <div class="footer-info">support@medibook.com · 01XXXXXXXXX</div>
+    <div class="footer-copy">© 2026 MediBook. All rights reserved.</div>
+  </footer>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
